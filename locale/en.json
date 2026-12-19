@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Exam Coach",
+    "description": "A local wrong-answer book with spaced repetition: add mistakes, auto-classify subject and error type, explain, quiz with hidden answers, grade, review and stats. Stored in .dsh/exam-coach/wrongbook.json. No config, no API key."
+  }
+}

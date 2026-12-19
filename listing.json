@@ -1,0 +1,19 @@
+{
+  "name": "dsh-exam-coach",
+  "displayName": { "en": "Exam Coach", "zh": "错题教练" },
+  "tagline": {
+    "en": "Local wrong-answer book with spaced repetition: add, explain, quiz, grade, review.",
+    "zh": "本地错题本 + 间隔复习：收录、解析、小测、判分、今日复习"
+  },
+  "description": {
+    "en": "A wrong-answer book stored in the workspace (.dsh/exam-coach/wrongbook.json, .bak before every write). wrongbook_add auto-infers subject (e.g. 一次函数/二次方程 → 数学) and error_type (concept | calc | careless | reading); wrongbook_explain gives three correction steps for the error type; wrongbook_quiz hides answers; wrongbook_grade doubles the interval when correct (min 1 day), resets to 1 day when wrong and sets due = today + interval; wrongbook_review lists due/overdue items; wrongbook_stats summarizes. No config, no API key.",
+    "zh": "错题存于工作区 .dsh/exam-coach/wrongbook.json（每次写入先 .bak）：wrongbook_add 自动识别科目（一次函数/二次方程 → 数学）与错因（concept/calc/careless/reading）；wrongbook_explain 给对应错因的三步纠正；wrongbook_quiz 出题并隐藏答案；wrongbook_grade 答对间隔翻倍（至少 1 天）、答错回到 1 天、due = 今天 + 间隔；wrongbook_review 列今日及逾期；wrongbook_stats 统计。零配置、零密钥。"
+  },
+  "tags": ["dsh", "study", "wrong-answer-book", "spaced-repetition", "exam", "learning"],
+  "tools": ["wrongbook_add", "wrongbook_explain", "wrongbook_quiz", "wrongbook_grade", "wrongbook_review", "wrongbook_stats"],
+  "commands": ["wrong"],
+  "install": "dsh plugin --profile web add dsh-exam-coach",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}
